@@ -1,0 +1,1 @@
+# [Reversible jump Markov chain Monte Carlo](https://en.wikipedia.org/wiki/Reversible-jump_Markov_chain_Monte_Carlo)
