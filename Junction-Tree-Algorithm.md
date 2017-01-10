@@ -1,0 +1,1 @@
+# [Junction Tree Algorithm](https://en.wikipedia.org/wiki/Junction_tree_algorithm)
