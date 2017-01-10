@@ -1,7 +1,7 @@
 A branch of computational theory dealing with the difficulty of certain problems that are believed to be solvable by computer, and their relationships to each other.
 
 **Classes**
-* [DTIME](../DTIME)
+* [DTIME](DTIME)
 * P
 * EXPTIME
 * NTIME
