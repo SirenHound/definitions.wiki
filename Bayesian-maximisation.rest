@@ -1,0 +1,1 @@
+\log p(D, S^h) = \log p(D|S^h) + \log p(S^h)
