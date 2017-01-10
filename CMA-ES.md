@@ -1,1 +1,1 @@
-# [Covariance Matrix Adaptaion Evolution Strategy](https://en.wikipedia.org/wiki/CMA-ES)
+# [Covariance Matrix Adaptation Evolution Strategy](https://en.wikipedia.org/wiki/CMA-ES)
