@@ -1,0 +1,2 @@
+# [Posterior Probability](https://en.wikipedia.org/wiki/Posterior_probability)
+The likelihood of an event occurring (eg. a result fitting the requirements of a Bayesian network), once the pre-existing conditions leading up to that event are incorporated.
